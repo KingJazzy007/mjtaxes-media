@@ -7,7 +7,7 @@
 .mj-wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 .mj-sec{padding:72px 0}.mj-sec.alt{background:var(--bg)}.mj-sec.navy{background:var(--n);color:#fff}
 .mj-sec.navy h2,.mj-sec.navy h3{color:#fff}
-.mj-center{text-align:center}.mj-lead{font-size:18px;color:var(--mut);max-width:760px;margin:0 auto 36px}
+.mj-center,.mj-center p{text-align:center}.mj-lead{font-size:18px;color:var(--mut);max-width:760px;margin:0 auto 36px}
 .mj-eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--r);margin-bottom:10px}
 .mj-sec.navy .mj-eyebrow,.mj-hero .mj-eyebrow{color:var(--g)}
 .mj-gold{color:var(--g)}
@@ -25,7 +25,7 @@
 .mj-chips{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14px;color:#D6DEEC}
 .mj-chips span:before{content:"✓";color:var(--g);font-weight:700;margin-right:7px}
 /* grids & cards */
-.mj-grid{display:grid;gap:22px}.mj-g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.mj-g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.mj-g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.mj-grid{display:grid;gap:22px}.mj-g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.mj-g3{grid-template-columns:repeat(3,1fr)}.mj-g4{grid-template-columns:repeat(4,1fr)}
 .mj-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;box-shadow:0 6px 20px rgba(11,42,91,.06);display:flex;flex-direction:column}
 .mj-card h3{margin-bottom:8px}.mj-card p{color:var(--mut);font-size:15px}
 .mj-card .mj-more{margin-top:auto;font-weight:600;color:var(--r);text-decoration:none;font-size:15px}
@@ -68,4 +68,5 @@
 /* contact */
 .mj-form{display:grid;gap:14px}.mj-form input,.mj-form select,.mj-form textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
 .mj-form button{border:0;cursor:pointer}
-@media(max-width:700px){.mj-sec{padding:52px 0}.mj-hero{padding:60px 0 50px}.mj-cta{padding:34px 24px}.mj-btn{width:100%;justify-content:center}}
+@media(max-width:980px){.mj-g3,.mj-g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.mj-g3,.mj-g4,.mj-g2{grid-template-columns:1fr}.mj-sec{padding:52px 0}.mj-hero{padding:60px 0 50px}.mj-cta{padding:34px 24px}.mj-btn{width:100%;justify-content:center}}
