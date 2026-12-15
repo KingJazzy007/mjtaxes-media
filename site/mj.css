@@ -6,7 +6,7 @@
 .mj p{margin:0 0 1em}.mj a{color:var(--n)}
 .mj-wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 .mj-sec{padding:72px 0}.mj-sec.alt{background:var(--bg)}.mj-sec.navy{background:var(--n);color:#fff}
-.mj-sec.navy h2,.mj-sec.navy h3{color:#fff}
+.mj-sec.navy h2,.mj-sec.navy h3{color:#fff}.mj-sec.navy .mj-card h3{color:var(--n)}
 .mj-center,.mj-center p{text-align:center!important}.mj .mj-lead{font-size:18px;color:var(--mut);max-width:760px;margin:0 auto 36px}
 .mj-eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--r);margin-bottom:10px}
 .mj-sec.navy .mj-eyebrow,.mj-hero .mj-eyebrow{color:var(--g)}
