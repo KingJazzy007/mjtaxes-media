@@ -70,3 +70,12 @@
 .mj-form button{border:0;cursor:pointer}
 @media(max-width:980px){.mj-g3,.mj-g4{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.mj-g3,.mj-g4,.mj-g2{grid-template-columns:1fr}.mj-sec{padding:52px 0}.mj-hero{padding:60px 0 50px}.mj-cta{padding:34px 24px}.mj-btn{width:100%;justify-content:center}}
+.mj-pcard h3{margin-bottom:2px}.mj-pcard .who{font-size:14px;color:var(--mut);margin:0 0 6px}
+.mj-pcard .mj-checks li{font-size:14px;padding:4px 0 4px 24px}
+.mj-pcard .mj-btn{margin-top:auto;justify-content:center}
+.mj-free{background:linear-gradient(120deg,#FFF6DF,#FFFFFF);border:2px dashed var(--g)}
+.mj-inc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 28px;max-width:980px;margin:0 auto}
+.mj-inc div{padding-left:30px;position:relative;font-weight:500}.mj-inc div:before{content:"✓";position:absolute;left:0;top:-2px;width:22px;height:22px;border-radius:50%;background:var(--g);color:var(--n);font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mj-table td.y{color:#1a7f37;font-weight:700}.mj-table td.n{color:var(--r);font-weight:700}
+.mj-tabs{display:flex;justify-content:center;gap:10px;margin:0 0 30px}.mj-tabs a{padding:10px 22px;border-radius:30px;border:2px solid var(--n);color:var(--n);font-weight:600;text-decoration:none}.mj-tabs a.on{background:var(--n);color:#fff}
+@media(max-width:700px){.mj-inc{grid-template-columns:1fr}}
