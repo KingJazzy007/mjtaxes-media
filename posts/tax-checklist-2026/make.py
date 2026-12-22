@@ -39,7 +39,7 @@ f"""{icon('house')}<div class='k' style='margin-top:40px'>04 · WHERE YOU LIVE</
 f"""{icon('cap')}<div class='k' style='margin-top:40px'>05 · NEW TO CANADA?</div>
 <h1 style='font-size:80px;margin-top:20px'>A few <span class='g'>extra details</span></h1>
 <ul><li class='ok'>SIN and the date you arrived in Canada</li><li class='ok'>Income earned before you arrived (outside Canada)</li><li class='ok'>Marital status and spouse's income</li><li class='ok'>Bank details for direct deposit</li></ul>
-<p class='b' style='font-size:34px'>Filing your first return can start benefits like the <span class='g'>GST/HST credit</span>.</p>""",
+<p class='b' style='font-size:34px'>Filing every year keeps benefits like the <span class='g'>Canada Groceries &amp; Essentials Benefit</span> coming.</p>""",
 f"""{icon('alert')}<div class='k' style='margin-top:40px'>DATES TO REMEMBER</div>
 <h1 style='font-size:76px;margin-top:20px'>2026 tax year</h1>
 <div class='glass' style='margin-top:36px;padding:16px 40px'>
