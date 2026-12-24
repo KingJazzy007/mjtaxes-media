@@ -93,8 +93,8 @@ let busy=false;
 const full=f=>{const v=S[f.k];if(f.t==='files')return'';if(f.t==='kids')return S.kids.filter(k=>k.n).map(k=>[k.n,k.d,k.g].filter(Boolean).join(', ')).join(' | ');if(f.t==='money')return Object.entries(v||{}).filter(x=>x[1]).map(([a,b])=>a+': $'+b).join(' | ');if(f.t==='agree')return v?'Yes':'';return Array.isArray(v)?v.join(', '):v||''};
 const sec=n=>{const s=sts().find(s=>s.n===n);return s?s.f.filter(f=>vis(f)&&f.k!=='sin').map(f=>[f.l||LB[f.k],full(f)]).filter(x=>x[1]).map(x=>x[0]+' '+(/[?:]$/.test(x[0])?'':'- ')+x[1]).join('\n'):''};
 async function send(){if(busy)return;busy=true;const bt=A.querySelector('.bt.p');bt.disabled=true;bt.textContent=files.length?'Sending your files...':'Sending...';A.querySelector('.fail')?.remove();
- try{const page=await(await fetch(location.pathname+location.search+(location.search?'&':'?')+'nc='+Date.now(),{credentials:'same-origin',cache:'no-store'})).text();
-  const w=new DOMParser().parseFromString(page,'text/html').querySelector('.mji-hook .mf-form-wrapper');if(!w)throw Error('no form');
+ try{let w=null;try{const page=await(await fetch(location.pathname+location.search+(location.search?'&':'?')+'nc='+Date.now(),{credentials:'same-origin',cache:'no-store'})).text();w=new DOMParser().parseFromString(page,'text/html').querySelector('.mji-hook .mf-form-wrapper')}catch(e){}
+  w=w||document.querySelector('.mji-hook .mf-form-wrapper');if(!w)throw Error('no form');
   const fd=new FormData(),add=(k,v)=>fd.append(k,v||'');
   add('form_nonce',w.dataset.formNonce);
   add('mf-fullName',(S.fn+' '+S.ln).trim());add('mf-email',S.em);add('mf-phone',S.ph);add('mf-dob',S.db);add('mf-sin',S.sin);add('mf-contact',S.ct);
